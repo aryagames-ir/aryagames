@@ -4,4 +4,5 @@ posthog.init('phc_orv7aepHAfoAfySgSMRodaG2Ga4LohCyHdB37UG9Pbnw', {
     ui_host: 'https://us.posthog.com', // needed with a proxy so links point back to PostHog
     defaults: '2026-05-30',
     person_profiles: 'identified_only',
+    capture_performance: { web_vitals: true },
 });

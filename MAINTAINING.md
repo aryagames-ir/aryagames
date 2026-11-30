@@ -31,6 +31,8 @@ python3 tools/build_site.py
 python3 -m http.server -d _site 8000   # http://localhost:8000
 ```
 
+Both pages load `site/assets/posthog.js`, which enables Web Vitals in the browser SDK. Run `node tools/test_posthog_config.cjs` to check the setting without sending analytics.
+
 ## Custom domain
 The site is served at https://aryagames.ir: `site/CNAME` holds the domain, and it is set in Settings → Pages. The DNS is on Cloudflare: A records to GitHub's Pages IPs and `www` as a CNAME to `aryagames-ir.github.io`, all DNS only (grey cloud).
 
