@@ -81,6 +81,11 @@ code { font-size: .9em; background: var(--bg-alt); padding: .1em .4em; border-ra
 }
 .btn.primary { background: var(--saffron); color: var(--btn-ink); box-shadow: 0 2px 0 #B98313; }
 .btn.primary:hover { transform: translateY(-1px); box-shadow: 0 4px 0 #B98313; }
+.btn.ghost {
+  color: var(--parchment); border: 1.5px solid color-mix(in srgb, var(--parchment) 55%, transparent);
+  background: color-mix(in srgb, var(--parchment) 8%, transparent);
+}
+.btn.ghost:hover { transform: translateY(-1px); border-color: var(--parchment); background: color-mix(in srgb, var(--parchment) 14%, transparent); }
 .btn.big { font-size: 1.15rem; padding: .7em 1.8em; }
 
 /* Hero: lapis with a faint girih star pattern, the cards are the hero */
@@ -290,6 +295,10 @@ code { font-size: .9em; background: var(--bg-alt); padding: .1em .4em; border-ra
   display: inline-flex; align-items: center; gap: 8px; font-size: .92rem;
   background: var(--surface); border: 1px dashed var(--line); border-radius: 999px; padding: .35em .5em .35em 1em;
 }
+.play-online-label { margin: 28px 0 0; }
+.footer-links { margin: 0; opacity: .9; }
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
 .help { margin-top: 40px; display: grid; gap: 10px; }
 .help details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; }
 .help summary { cursor: pointer; font-weight: 700; }
