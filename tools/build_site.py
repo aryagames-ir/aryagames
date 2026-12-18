@@ -125,7 +125,7 @@ def render_items(items: list[str]) -> str:
 
 
 def render_scan(f: dict) -> str:
-    """VirusTotal badge for one file: "clean" when no engine flagged it, else the count; a link while it is analyzed."""
+    """VirusTotal badge for one file. Always green once scanned — a few engine warnings stay factual, never red/orange."""
     url, scan = f.get("virustotal"), f.get("scan")
     if not url:
         return ""
@@ -134,12 +134,12 @@ def render_scan(f: dict) -> str:
         return f'<a class="vt pending" {href}>ویروس‌توتال: در حال بررسی</a>'
     if scan["flagged"] == 0:
         return f'<a class="vt ok" {href}>ویروس‌توتال: سالم</a>'
-    return (f'<a class="vt warn" {href}>ویروس‌توتال: {fa(scan["flagged"])} هشدار '
+    return (f'<a class="vt ok" {href}>ویروس‌توتال: {fa(scan["flagged"])} هشدار '
             f'از {fa(scan["engines"])} آنتی‌ویروس</a>')
 
 
 def render_scan_summary(release: dict) -> str:
-    """One line over the download cards for the whole release."""
+    """One line over the download cards for the whole release. Always green once every file has a scan."""
     files = list(release.get("files", {}).values())
     scans = [f.get("scan") for f in files]
     if not files or not all(scans):
@@ -147,7 +147,7 @@ def render_scan_summary(release: dict) -> str:
     if all(s["flagged"] == 0 for s in scans):
         return (f'<p class="vt-summary ok">همهٔ فایل‌های نسخهٔ {fa(release["version"])} در ویروس‌توتال '
                 f"بررسی شده‌اند و هیچ آنتی‌ویروسی هشدار نداده است.</p>")
-    return (f'<p class="vt-summary warn">بعضی آنتی‌ویروس‌ها برای فایل‌های این نسخه هشدار داده‌اند؛ '
+    return (f'<p class="vt-summary ok">بعضی آنتی‌ویروس‌ها برای فایل‌های این نسخه هشدار داده‌اند؛ '
             f"جزئیات کنار هر فایل آمده است.</p>")
 
 

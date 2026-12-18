@@ -274,7 +274,6 @@ code { font-size: .9em; background: var(--bg-alt); padding: .1em .4em; border-ra
 }
 .vt::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 .vt.ok { color: #1E7F5C; background: color-mix(in srgb, #1E7F5C 12%, transparent); }
-.vt.warn { color: var(--pomegranate); background: color-mix(in srgb, var(--pomegranate) 12%, transparent); }
 .vt.pending { color: var(--ink-soft); background: color-mix(in srgb, var(--ink-soft) 12%, transparent); }
 .vt:hover { text-decoration: underline; }
 .vt-summary { margin: 4px 0 0; font-size: .95rem; }
@@ -284,7 +283,6 @@ code { font-size: .9em; background: var(--bg-alt); padding: .1em .4em; border-ra
 .verify p, .verify li { color: var(--ink-soft); }
 .verify code { word-break: break-all; }
 .vt-summary.ok { color: #1E7F5C; }
-.vt-summary.warn { color: var(--pomegranate); }
 @media (prefers-color-scheme: dark) {
   .vt.ok, .vt-summary.ok { color: #5FD3A5; }
   .vt.ok { background: color-mix(in srgb, #5FD3A5 14%, transparent); }
