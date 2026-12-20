@@ -1,72 +1,72 @@
 {
-  "version": "0.40.0",
-  "tag": "v0.40.0",
-  "date": "2026-12-14",
+  "version": "0.41.0",
+  "tag": "v0.41.0",
+  "date": "2026-12-20",
   "files": {
     "android-arm64": {
-      "name": "IranianCards-0.40.0-android-arm64.apk",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-android-arm64.apk",
-      "size": 82028069,
-      "sha256": "42c69d81637b72629b0c6d23eba560cc0ee0b9059b9320b8c3c67d246118a0e5",
-      "virustotal": "https://www.virustotal.com/gui/file/42c69d81637b72629b0c6d23eba560cc0ee0b9059b9320b8c3c67d246118a0e5",
+      "name": "IranianCards-0.41.0-android-arm64.apk",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-android-arm64.apk",
+      "size": 82071061,
+      "sha256": "30b3853d08131e4f893c79ee7235d8f83745d4afeb6815c43926acaa8c41d60f",
+      "virustotal": "https://www.virustotal.com/gui/file/30b3853d08131e4f893c79ee7235d8f83745d4afeb6815c43926acaa8c41d60f",
       "scan": {
-        "flagged": 1,
-        "engines": 61
+        "flagged": 0,
+        "engines": 67
       }
     },
     "android-armv7": {
-      "name": "IranianCards-0.40.0-android-armv7.apk",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-android-armv7.apk",
-      "size": 83269953,
-      "sha256": "fd0442cc19a07e3b0571394b0e36bfe9885df14bae7efefeb47bb7db980e361c",
-      "virustotal": "https://www.virustotal.com/gui/file/fd0442cc19a07e3b0571394b0e36bfe9885df14bae7efefeb47bb7db980e361c",
+      "name": "IranianCards-0.41.0-android-armv7.apk",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-android-armv7.apk",
+      "size": 83312297,
+      "sha256": "5d21d496d188d9616126ef55f086f24d49aa917b2989352ce639867e1e98f4cd",
+      "virustotal": "https://www.virustotal.com/gui/file/5d21d496d188d9616126ef55f086f24d49aa917b2989352ce639867e1e98f4cd",
       "scan": {
-        "flagged": 1,
+        "flagged": 0,
         "engines": 67
       }
     },
     "linux-x86_64": {
-      "name": "IranianCards-0.40.0-linux-x86_64.zip",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-linux-x86_64.zip",
-      "size": 83713074,
-      "sha256": "8334e96dccf699f977cee09e5b94fa49180ae1c0836d74e82e7a0790fcb8cf01",
-      "virustotal": "https://www.virustotal.com/gui/file/8334e96dccf699f977cee09e5b94fa49180ae1c0836d74e82e7a0790fcb8cf01",
+      "name": "IranianCards-0.41.0-linux-x86_64.zip",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-linux-x86_64.zip",
+      "size": 83723911,
+      "sha256": "0bd8686b33772c65a3c6b23ff722985d1b5c2ceb7e29c502f687b908a1466a37",
+      "virustotal": "https://www.virustotal.com/gui/file/0bd8686b33772c65a3c6b23ff722985d1b5c2ceb7e29c502f687b908a1466a37",
       "scan": {
-        "flagged": 1,
-        "engines": 67
+        "flagged": 0,
+        "engines": 62
       }
     },
     "macos-arm64": {
-      "name": "IranianCards-0.40.0-macos-arm64.zip",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-macos-arm64.zip",
-      "size": 82039960,
-      "sha256": "6bab69376d664b7f859795b4734c4fd0d0a30975e9b6e78397fc66f1fd43e80f",
-      "virustotal": "https://www.virustotal.com/gui/file/6bab69376d664b7f859795b4734c4fd0d0a30975e9b6e78397fc66f1fd43e80f",
+      "name": "IranianCards-0.41.0-macos-arm64.zip",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-macos-arm64.zip",
+      "size": 82047339,
+      "sha256": "fc91b5906a18cf6587965d9ea27423867f4328a5cc7f53eedd9b0f1f22535318",
+      "virustotal": "https://www.virustotal.com/gui/file/fc91b5906a18cf6587965d9ea27423867f4328a5cc7f53eedd9b0f1f22535318",
       "scan": {
-        "flagged": 1,
+        "flagged": 0,
         "engines": 67
       }
     },
     "macos-x86_64": {
-      "name": "IranianCards-0.40.0-macos-x86_64.zip",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-macos-x86_64.zip",
-      "size": 86373099,
-      "sha256": "2944630fd6de174723475db36b9f8270ace6944746f756271f24345c853854d4",
-      "virustotal": "https://www.virustotal.com/gui/file/2944630fd6de174723475db36b9f8270ace6944746f756271f24345c853854d4",
+      "name": "IranianCards-0.41.0-macos-x86_64.zip",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-macos-x86_64.zip",
+      "size": 86380062,
+      "sha256": "68d6a78660fe999073b3a0b5596d9439434d2e8efc632058aa7bda703a08b7d1",
+      "virustotal": "https://www.virustotal.com/gui/file/68d6a78660fe999073b3a0b5596d9439434d2e8efc632058aa7bda703a08b7d1",
       "scan": {
-        "flagged": 1,
+        "flagged": 0,
         "engines": 67
       }
     },
     "windows": {
-      "name": "IranianCards-0.40.0-windows.zip",
-      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.40.0/IranianCards-0.40.0-windows.zip",
-      "size": 92888014,
-      "sha256": "faba7b01bfe55686eac9a2582352c7a7914c77cf2151cd9bff5b4b5039069d16",
-      "virustotal": "https://www.virustotal.com/gui/file/faba7b01bfe55686eac9a2582352c7a7914c77cf2151cd9bff5b4b5039069d16",
+      "name": "IranianCards-0.41.0-windows.zip",
+      "url": "https://github.com/aryagames-ir/aryagames/releases/download/v0.41.0/IranianCards-0.41.0-windows.zip",
+      "size": 92898952,
+      "sha256": "c6bde2c6479d34dfca47fce216605af706c642b40e867953c0f60d2212b99c66",
+      "virustotal": "https://www.virustotal.com/gui/file/c6bde2c6479d34dfca47fce216605af706c642b40e867953c0f60d2212b99c66",
       "scan": {
-        "flagged": 1,
-        "engines": 63
+        "flagged": 0,
+        "engines": 60
       }
     }
   }
